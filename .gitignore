@@ -12,3 +12,4 @@ _pycache_/
 _pycache_/
 *.py[cod]
 .pytest_cache/
+.py[cod]
